@@ -6,7 +6,15 @@
       "name": "cv-info",
       "type": "instructions",
       "description": "Retrieve CV, biography, experience, skills, and contact information for Mathieu Drouet, Chief AI, Technology & Product Officer (CATPO) based in Lille, France. Available in French and English.",
-      "url": "https://cv.drouet.io/.well-known/agent-skills/cv-info/SKILL.md"
+      "url": "https://cv.drouet.io/.well-known/agent-skills/cv-info/SKILL.md",
+      "sha256": "d308ecdb3fc4840bde8faa2c27342a1fa3b9cba3241fcced64f7c23ccfb62cbf"
+    },
+    {
+      "name": "site-search",
+      "type": "api",
+      "description": "Full-text search over every public page of the CV site via Cloudflare Search for Agents (/.well-known/search?q=), returning Markdown passages",
+      "url": "https://cv.drouet.io/.well-known/agent-skills/site-search/SKILL.md",
+      "sha256": "e9482f887a1061f6d0b681e2151fd61f9da549cfc742ce4ffc9e94f37cc47dab"
     }
   ]
 }
