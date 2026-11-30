@@ -29,13 +29,18 @@ curl -X QUERY "https://cv.drouet.io/.well-known/search" \
 
 ## Response
 
-Markdown: the matching passages, each with the URL of the page it comes from
-and a relevance score. Follow the URL to read the full page.
+Markdown, not a generated answer: a `# Search results for: "…"` heading,
+then one `## <indexed document path> (score: …)` section per match, holding the
+retrieved passage. The path is the document as indexed, not a page URL.
 
 The CV itself is also published whole as Markdown: `/cv.md` (French) and
 `/en/cv.md` (English).
 
 ## Scope
 
-Only public pages are indexed. Nothing behind a password or a private link is
-searchable.
+The index is built by Cloudflare's crawler from the public site. Access to the
+endpoint follows the site's bot management, AI Crawl Control and WAF settings.
+
+## Reference
+
+https://developers.cloudflare.com/ai-search/how-to/search-for-agents/

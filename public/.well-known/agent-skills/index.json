@@ -14,7 +14,7 @@
       "type": "api",
       "description": "Full-text search over every public page of the CV site via Cloudflare Search for Agents (/.well-known/search?q=), returning Markdown passages",
       "url": "https://cv.drouet.io/.well-known/agent-skills/site-search/SKILL.md",
-      "sha256": "e9482f887a1061f6d0b681e2151fd61f9da549cfc742ce4ffc9e94f37cc47dab"
+      "sha256": "8d7f1adb91693a78b91220b2b0d9e47479b5bbb6d1eb2a27242be44ebf213fba"
     }
   ]
 }
