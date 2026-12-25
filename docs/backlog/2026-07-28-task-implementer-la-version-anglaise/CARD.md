@@ -8,7 +8,7 @@ effort: XL
 tags: [i18n, jalon-3]
 created: 2026-07-28
 edited: 2026-07-28
-links: [[2026-07-28-spec-cv-humains-et-agents]], [[2026-07-28-task-choisir-la-strategie-bilingue]]
+links: ["[[2026-07-28-spec-cv-humains-et-agents]]", "[[2026-07-28-task-choisir-la-strategie-bilingue]]"]
 ref: I18N-2
 ---
 
